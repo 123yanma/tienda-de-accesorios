@@ -1,0 +1,11 @@
+CREATE TABLE productos (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    nombre TEXT NOT NULL,
+    precio REAL NOT NULL,
+    descripcion TEXT
+);
+
+INSERT INTO productos (nombre, precio, descripcion) VALUES
+("Collar de plata", 50.0, "Collar elegante de plata fina."),
+("Pulsera de cuero", 30.0, "Pulsera hecha a mano en cuero."),
+("Aretes dorados", 45.0, "Aretes bañados en oro 18k.");

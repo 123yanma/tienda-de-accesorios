@@ -1,0 +1,188 @@
+{% extends "base.html" %}
+
+{% block title %}Productos - Accesorios Premium{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="hero bg-dark text-white text-center py-5" 
+         style="background: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30') center/cover no-repeat;">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Nuestros Productos</h1>
+    <p class="lead">Explora nuestra colección exclusiva de accesorios para todos los estilos y ocasiones.</p>
+  </div>
+</section>
+
+<!-- Catálogo -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row text-center mb-5">
+      <h2 class="fw-bold">Catálogo de Accesorios</h2>
+      <p class="text-muted">Encuentra productos de alta calidad diseñados especialmente para ti. Cada accesorio combina estilo, durabilidad y elegancia.</p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Producto 1 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg border-0 h-100 product-card" style="background: url('https://images.unsplash.com/photo-1511389026070-a14ae610a1be') center/cover no-repeat; color: white;">
+          <div class="card-body d-flex flex-column justify-content-end text-center bg-dark bg-opacity-50">
+            <h5 class="card-title fw-bold">Relojes Elegantes</h5>
+            <p class="card-text">Relojes de lujo y casuales, perfectos para toda ocasión.</p>
+            <button class="btn btn-warning fw-bold" data-bs-toggle="modal" data-bs-target="#compraModal" data-producto="Relojes Elegantes">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg border-0 h-100 product-card" style="background: url('https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f') center/cover no-repeat; color: white;">
+          <div class="card-body d-flex flex-column justify-content-end text-center bg-dark bg-opacity-50">
+            <h5 class="card-title fw-bold">Gafas de Sol</h5>
+            <p class="card-text">Diseños modernos y sofisticados que protegen tus ojos con estilo.</p>
+            <button class="btn btn-warning fw-bold" data-bs-toggle="modal" data-bs-target="#compraModal" data-producto="Gafas de Sol">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg border-0 h-100 product-card" style="background: url('https://images.unsplash.com/photo-1596464716127-f2bdf9b6ae1b') center/cover no-repeat; color: white;">
+          <div class="card-body d-flex flex-column justify-content-end text-center bg-dark bg-opacity-50">
+            <h5 class="card-title fw-bold">Bolsos y Carteras</h5>
+            <p class="card-text">Accesorios con diseño único para acompañarte todos los días.</p>
+            <button class="btn btn-warning fw-bold" data-bs-toggle="modal" data-bs-target="#compraModal" data-producto="Bolsos y Carteras">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 4 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg border-0 h-100 product-card" style="background: url('https://images.unsplash.com/photo-1600180758895-7d4e80dfb5cb') center/cover no-repeat; color: white;">
+          <div class="card-body d-flex flex-column justify-content-end text-center bg-dark bg-opacity-50">
+            <h5 class="card-title fw-bold">Pulseras Modernas</h5>
+            <p class="card-text">Diseños artesanales y metálicos para complementar tu look diario.</p>
+            <button class="btn btn-warning fw-bold" data-bs-toggle="modal" data-bs-target="#compraModal" data-producto="Pulseras Modernas">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 5 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg border-0 h-100 product-card" style="background: url('https://images.unsplash.com/photo-1589902864964-594f11d4a1bd') center/cover no-repeat; color: white;">
+          <div class="card-body d-flex flex-column justify-content-end text-center bg-dark bg-opacity-50">
+            <h5 class="card-title fw-bold">Anillos Exclusivos</h5>
+            <p class="card-text">Dale un toque de distinción con nuestra colección premium.</p>
+            <button class="btn btn-warning fw-bold" data-bs-toggle="modal" data-bs-target="#compraModal" data-producto="Anillos Exclusivos">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 6 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg border-0 h-100 product-card" style="background: url('https://images.unsplash.com/photo-1575936123452-b67c3203c357') center/cover no-repeat; color: white;">
+          <div class="card-body d-flex flex-column justify-content-end text-center bg-dark bg-opacity-50">
+            <h5 class="card-title fw-bold">Auriculares</h5>
+            <p class="card-text">Sonido de calidad y estilo en cada accesorio de audio.</p>
+            <button class="btn btn-warning fw-bold" data-bs-toggle="modal" data-bs-target="#compraModal" data-producto="Auriculares">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 7 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg border-0 h-100 product-card" style="background: url('https://images.unsplash.com/photo-1598300055227-63515e2ad1cf') center/cover no-repeat; color: white;">
+          <div class="card-body d-flex flex-column justify-content-end text-center bg-dark bg-opacity-50">
+            <h5 class="card-title fw-bold">Cinturones de Piel</h5>
+            <p class="card-text">Elegantes, duraderos y perfectos para cualquier atuendo.</p>
+            <button class="btn btn-warning fw-bold" data-bs-toggle="modal" data-bs-target="#compraModal" data-producto="Cinturones de Piel">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 8 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg border-0 h-100 product-card" style="background: url('https://images.unsplash.com/photo-1585238342023-62e7b1b4a5e3') center/cover no-repeat; color: white;">
+          <div class="card-body d-flex flex-column justify-content-end text-center bg-dark bg-opacity-50">
+            <h5 class="card-title fw-bold">Mochilas de Moda</h5>
+            <p class="card-text">Comodidad y estilo para tu día a día o viajes cortos.</p>
+            <button class="btn btn-warning fw-bold" data-bs-toggle="modal" data-bs-target="#compraModal" data-producto="Mochilas de Moda">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producto 9 -->
+      <div class="col-md-4">
+        <div class="card shadow-lg border-0 h-100 product-card" style="background: url('https://images.unsplash.com/photo-1598300055363-9a90a05aeb15') center/cover no-repeat; color: white;">
+          <div class="card-body d-flex flex-column justify-content-end text-center bg-dark bg-opacity-50">
+            <h5 class="card-title fw-bold">Llaveros Creativos</h5>
+            <p class="card-text">Pequeños detalles que marcan la diferencia.</p>
+            <button class="btn btn-warning fw-bold" data-bs-toggle="modal" data-bs-target="#compraModal" data-producto="Llaveros Creativos">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Modal de compra -->
+<div class="modal fade" id="compraModal" tabindex="-1" aria-labelledby="compraModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form action="{{ url_for('realizar_compra') }}" method="POST">
+        <div class="modal-header">
+          <h5 class="modal-title" id="compraModalLabel">Realizar Pedido</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <input type="hidden" name="producto" id="productoModal">
+
+          <div class="mb-3">
+            <label class="form-label">Nombre</label>
+            <input type="text" name="nombre" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Correo electrónico</label>
+            <input type="email" name="email" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Teléfono</label>
+            <input type="text" name="telefono" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Mensaje adicional</label>
+            <textarea name="mensaje" class="form-control" rows="3"></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          <button type="submit" class="btn btn-primary">Enviar Pedido</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Script para pasar el nombre del producto al modal
+  var compraModal = document.getElementById('compraModal')
+  compraModal.addEventListener('show.bs.modal', function (event) {
+    var button = event.relatedTarget
+    var producto = button.getAttribute('data-producto')
+    var inputProducto = compraModal.querySelector('#productoModal')
+    inputProducto.value = producto
+  })
+</script>
+
+<style>
+  .product-card {
+    transition: transform 0.3s ease-in-out;
+    height: 350px;
+  }
+  .product-card:hover {
+    transform: scale(1.05);
+  }
+</style>
+
+{% endblock %}
